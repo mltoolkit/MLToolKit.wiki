@@ -16,7 +16,7 @@ MLToolKit Project started by Sumudu Tennakoon as independent research and develo
 * 2019-08-12[v0.1.6]: Improved Features, Bug Fixes, Enhanced JSON input/output to the ML model bulding and scoring processes (JSON-MLS) and bug fixes.
 * 2019-08-31 [v0.1.7] : Added more data processing functions, Enhanced output formats, Enhanced model deployment, Overall improvements and bug fixes.
 
-Cite As
+## Cite As
 ```
 @misc{mltk2019,
   author =  "Sumudu Tennakoon",
